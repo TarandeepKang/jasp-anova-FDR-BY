@@ -1,0 +1,1263 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Language: id\n"
+"X-Source-Language: American English\n"
+"X-Qt-Contexts: true\n"
+
+msgctxt "Description|"
+msgid "ANOVA"
+msgstr "ANOVA"
+
+msgctxt "Description|"
+msgid "Classical"
+msgstr "Klasikal"
+
+msgctxt "Description|"
+msgid "Repeated Measures ANOVA"
+msgstr "ANOVA Pengukuran Berulang"
+
+msgctxt "Description|"
+msgid "ANCOVA"
+msgstr "ANCOVA"
+
+msgctxt "Description|"
+msgid "MANOVA"
+msgstr "MANOVA"
+
+msgctxt "Description|"
+msgid "Bayesian"
+msgstr "Bayesian"
+
+msgctxt "Description|"
+msgid "Bayesian ANOVA"
+msgstr "ANOVA Bayesian"
+
+msgctxt "Description|"
+msgid "Bayesian Repeated Measures ANOVA"
+msgstr "ANOVA Pengukuran Berulang Bayesian"
+
+msgctxt "Description|"
+msgid "Bayesian ANCOVA"
+msgstr "ANCOVA Bayesian"
+
+msgctxt "Ancova|"
+msgid "Dependent Variable"
+msgstr "Variabel Terikat"
+
+msgctxt "Ancova|"
+msgid "Fixed Factors"
+msgstr "Faktor Tetap"
+
+msgctxt "Ancova|"
+msgid "Random Factors"
+msgstr "Faktor Acak"
+
+msgctxt "Ancova|"
+msgid "Covariates"
+msgstr "Kovariat"
+
+msgctxt "Ancova|"
+msgid "WLS Weights"
+msgstr "Bobot WLS"
+
+msgctxt "Ancova|"
+msgid "Factor covariate independence check"
+msgstr "Pemeriksaan independensi kovariat faktor"
+
+msgctxt "AncovaBayesian|"
+msgid "Dependent Variable"
+msgstr "Variabel Terikat"
+
+msgctxt "AncovaBayesian|"
+msgid "Fixed Factors"
+msgstr "Faktor Tetap"
+
+msgctxt "AncovaBayesian|"
+msgid "Random Factors"
+msgstr "Faktor Acak"
+
+msgctxt "AncovaBayesian|"
+msgid "Covariates"
+msgstr "Kovariat"
+
+msgctxt "Anova|"
+msgid "Dependent Variable"
+msgstr "Variabel Terikat"
+
+msgctxt "Anova|"
+msgid "Fixed Factors"
+msgstr "Faktor Tetap"
+
+msgctxt "Anova|"
+msgid "Random Factors"
+msgstr "Faktor Acak"
+
+msgctxt "Anova|"
+msgid "WLS Weights"
+msgstr "Bobot WLS"
+
+msgctxt "AnovaBayesian|"
+msgid "Dependent Variable"
+msgstr "Variabel Terikat"
+
+msgctxt "AnovaBayesian|"
+msgid "Fixed Factors"
+msgstr "Faktor Tetap"
+
+msgctxt "AnovaBayesian|"
+msgid "Random Factors"
+msgstr "Faktor Acak"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Repeated Measures Factors"
+msgstr "Faktor Pengukuran Berulang"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Repeated Measures Cells"
+msgstr "Sel Pengukuran Berulang"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Between Subject Factors"
+msgstr "Faktor Antar Subyek"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Covariates"
+msgstr "Kovariat"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Model"
+msgstr "Model"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Repeated Measures Components"
+msgstr "Komponen Pengukuran Berulang"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Model Terms"
+msgstr "Ketentuan Model"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Between Subjects Components"
+msgstr "Komponen Antar Subyek"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Model terms"
+msgstr "Ketentuan model"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Assumption Checks"
+msgstr "Pemeriksaan Asumsi"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Sphericity tests"
+msgstr "Uji kebulatan"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Sphericity corrections"
+msgstr "Koreksi kebulatan"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "None"
+msgstr "Tidak ada"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Greenhouse-Geisser"
+msgstr "Greenhouse-Geisser"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Huynh-Feldt"
+msgstr "Huynh-Feldt"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Homogeneity tests"
+msgstr "Uji homogenitas"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Post Hoc Tests"
+msgstr "Uji Pos Hoc"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Effect size"
+msgstr "Besaran efek"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Correction"
+msgstr "Koreksi"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Holm"
+msgstr "Holm"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Bonferroni"
+msgstr "Bonferroni"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Tukey"
+msgstr "Tukey"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Factors"
+msgstr "Faktor"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Label y-axis"
+msgstr "Label aksis-y"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Average across unused RM factors"
+msgstr "Rata-rata di seluruh faktor pengukuran berulang yang tidak digunakan"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Pool error terms"
+msgstr "Kumpulan galat"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Nonparametrics"
+msgstr "Nonparametrik"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "RM Factor"
+msgstr "Faktor Pengukuran Berulang"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Optional Grouping Factor"
+msgstr "Faktor Pengelompokan Opsional"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Conover's post hoc tests"
+msgstr "Uji pos hoc Conover"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "Repeated Measures Factors"
+msgstr "Faktor Pengukuran Berulang"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "Repeated Measures Cells"
+msgstr "Sel Pengukuran Berulang"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "Between Subject Factors"
+msgstr "Faktor Antar Subyek"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "Covariates"
+msgstr "Kovariat"
+
+msgctxt "Manova|"
+msgid "Dependent Variables"
+msgstr "Variabel Terikat"
+
+msgctxt "Manova|"
+msgid "Fixed Factors"
+msgstr "Faktor Tetap"
+
+msgctxt "Manova|"
+msgid "Random Factors"
+msgstr "Faktor Acak"
+
+msgctxt "Manova|"
+msgid "Model"
+msgstr "Model"
+
+msgctxt "Manova|"
+msgid "Components"
+msgstr "Komponen"
+
+msgctxt "Manova|"
+msgid "Model Terms"
+msgstr "Ketentuan Model"
+
+msgctxt "Manova|"
+msgid "Include intercept"
+msgstr "Sertakan intersep"
+
+msgctxt "Manova|"
+msgid "Additional Options"
+msgstr "Opsi Tambahan"
+
+msgctxt "Manova|"
+msgid "Test"
+msgstr "Uji"
+
+msgctxt "Manova|"
+msgid "Pillai"
+msgstr "Pillai"
+
+msgctxt "Manova|"
+msgid "Wilks"
+msgstr "Wilks"
+
+msgctxt "Manova|"
+msgid "Hotelling-Lawley"
+msgstr "Hotelling-Lawley"
+
+msgctxt "Manova|"
+msgid "Roy"
+msgstr "Roy"
+
+msgctxt "Manova|"
+msgid "Assumption Checks"
+msgstr "Pemeriksaan Asumsi"
+
+msgctxt "Manova|"
+msgid "Homogeneity of covariance matrices"
+msgstr "Matrix homogenitas kovarians"
+
+msgctxt "Manova|"
+msgid "Multivariate normality"
+msgstr "Normalitas multivariat"
+
+msgctxt "Manova|"
+msgid "Display"
+msgstr "Tampilkan"
+
+msgctxt "Manova|"
+msgid "ANOVA tables"
+msgstr "Tabel ANOVA"
+
+msgctxt "Manova|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Rasio-p maksimum Vovk-Sellke"
+
+msgctxt "RainCloudPlots|"
+msgid "Raincloud Plots"
+msgstr "Plot Rainclouds"
+
+msgctxt "RainCloudPlots|"
+msgid "Factors"
+msgstr "Faktor"
+
+msgctxt "RainCloudPlots|"
+msgid "Horizontal Axis"
+msgstr "Aksis Horizontal"
+
+msgctxt "RainCloudPlots|"
+msgid "Separate Plots"
+msgstr "Plot Terpisah"
+
+msgctxt "RainCloudPlots|"
+msgid "Horizontal display"
+msgstr "Tampilan horizontal"
+
+msgctxt "RainCloudPlots|"
+msgid "Label y-axis"
+msgstr "Label aksis-y"
+
+msgctxt "Description|"
+msgid "Evaluate the difference between multiple means"
+msgstr "Evaluasi perbedaan antara rerata majemuk"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Scheffé"
+msgstr "Scheffé"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "RM Factor"
+msgstr "Faktor Pengukuran Berulang"
+
+msgctxt "OrderRestrictions|"
+msgid "Model 1"
+msgstr "Model 1"
+
+msgctxt "OrderRestrictions|"
+msgid "Click to learn more about the syntax for order restrictions."
+msgstr ""
+
+#, fuzzy
+msgctxt "OrderRestrictions|"
+msgid "Include intercept"
+msgstr "Sertakan intersep"
+
+msgctxt "OrderRestrictions|"
+msgid "Model comparison"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "None"
+msgstr "Tidak ada"
+
+msgctxt "OrderRestrictions|"
+msgid "HC0"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "HC1"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "HC2"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "HC3"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "HC4"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "HC4m"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "HC5"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Restricted Marginal Means"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid ""
+"Ctrl + Enter to apply. Click on the blue button above for help on the "
+"restriction syntax"
+msgstr ""
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid ""
+"This analysis was created with an older version of JASP (or a dynamic "
+"module). Since then, the model specification of the Bayesian Repeated "
+"Measures ANOVA has changed. By default, all models now include random slopes "
+"for all but the highest order repeated-measures interaction to avoid "
+"discrepancies with the frequentist repeated measures ANOVA."
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Additional Options"
+msgstr "Opsi Tambahan"
+
+msgctxt "AdditionalOptions|"
+msgid "Specify Prior on Coefficients"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "For fixed and random terms"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "For each term individually"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "r scale fixed effects"
+msgstr "efek tetap skala r"
+
+msgctxt "AdditionalOptions|"
+msgid "r scale random effects"
+msgstr "efek acak skala r"
+
+msgctxt "AdditionalOptions|"
+msgid "r scale covariates"
+msgstr "kovariat skala r"
+
+msgctxt "AdditionalOptions|"
+msgid "Numerical Accuracy"
+msgstr "Keakuratan Numerik"
+
+msgctxt "AdditionalOptions|"
+msgid "Auto"
+msgstr "Otomatis"
+
+msgctxt "AdditionalOptions|"
+msgid "Manual"
+msgstr "Manual"
+
+msgctxt "AdditionalOptions|"
+msgid "No. samples"
+msgstr "No. sampel"
+
+msgctxt "AdditionalOptions|"
+msgid "Posterior Samples"
+msgstr "Sampel Posterior"
+
+msgctxt "AdditionalOptions|"
+msgid "Legacy results"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid ""
+"When checked, the random slopes of repeated measures factors are omitted as "
+"in JASP <=0.16. Omitting the random slopes may yield completely different "
+"results from the frequentist ANOVA."
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Hide nuisance in model"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid ""
+"When checked, the nuisance parameters common to all models are omitted from "
+"the model specification."
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Enforce the Principle of Marginality"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "For fixed effects"
+msgstr "Untuk efek tetap"
+
+msgctxt "AdditionalOptions|"
+msgid "For random slopes"
+msgstr "Untuk kemiringan acak"
+
+msgctxt "AdditionalOptions|"
+msgid "Model Prior"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Uniform"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Beta binomial"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "a"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "b"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Wilson"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "λ"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Castillo"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "u"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Bernoulli"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "p"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Custom"
+msgstr "Kustom"
+
+msgctxt "AdditionalOptions|"
+msgid "Term"
+msgstr "Istilah"
+
+msgctxt "AdditionalOptions|"
+msgid "Prior incl. prob."
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "r-scale"
+msgstr ""
+
+msgctxt "BayesFactorOrder|"
+msgid "Order"
+msgstr "Urutan"
+
+msgctxt "BayesFactorOrder|"
+msgid "Compare to best model"
+msgstr "Bandingkan dengan model terbaik"
+
+msgctxt "BayesFactorOrder|"
+msgid "Compare to null model"
+msgstr "Bandingkan dengan model nol"
+
+msgctxt "DefaultOptions|"
+msgid "Tables"
+msgstr "Tabel"
+
+msgctxt "DefaultOptions|"
+msgid "Effects"
+msgstr "Efek"
+
+msgctxt "DefaultOptions|"
+msgid "Across all models"
+msgstr ""
+
+msgctxt "DefaultOptions|"
+msgid "Across matched models"
+msgstr ""
+
+msgctxt "DefaultOptions|"
+msgid "Estimates"
+msgstr "Estimasi"
+
+msgctxt "DefaultOptions|"
+msgid "Model averaged R²"
+msgstr ""
+
+msgctxt "DefaultOptions|"
+msgid "Descriptives"
+msgstr "Deskriptif"
+
+msgctxt "DefaultOptions|"
+msgid "Credible interval"
+msgstr "Interval kredibel"
+
+msgctxt "DefaultOptions|"
+msgid "Order"
+msgstr "Urutan"
+
+msgctxt "DefaultOptions|"
+msgid "Compare to best model"
+msgstr "Bandingkan dengan model terbaik"
+
+msgctxt "DefaultOptions|"
+msgid "Compare to null model"
+msgstr "Bandingkan dengan model nol"
+
+msgctxt "DefaultOptions|"
+msgid "Plots"
+msgstr "Plot"
+
+msgctxt "DefaultOptions|"
+msgid "Model averaged posteriors"
+msgstr "Posterior rata-rata model"
+
+msgctxt "DefaultOptions|"
+msgid "Group levels in single plot"
+msgstr ""
+
+msgctxt "DefaultOptions|"
+msgid "Individual plot per level"
+msgstr "Plot individual per level"
+
+msgctxt "DefaultOptions|"
+msgid "Q-Q plot of residuals"
+msgstr ""
+
+msgctxt "DefaultOptions|"
+msgid "Posterior R²"
+msgstr "R² posterior"
+
+msgctxt "DescriptivesPlots|"
+msgid "Descriptives Plots"
+msgstr "Plot Deskriptif"
+
+msgctxt "DescriptivesPlots|"
+msgid "Factors"
+msgstr "Faktor"
+
+msgctxt "DescriptivesPlots|"
+msgid "Horizontal Axis"
+msgstr "Aksis Horizontal"
+
+msgctxt "DescriptivesPlots|"
+msgid "Separate Lines"
+msgstr "Garis Terpisah"
+
+msgctxt "DescriptivesPlots|"
+msgid "Separate Plots"
+msgstr "Plot Terpisah"
+
+msgctxt "DescriptivesPlots|"
+msgid "Display"
+msgstr "Tampilkan"
+
+msgctxt "DescriptivesPlots|"
+msgid "Credible interval"
+msgstr "Interval kredibel"
+
+msgctxt "ModelTerms|"
+msgid "Model"
+msgstr "Model"
+
+msgctxt "ModelTerms|"
+msgid "Components"
+msgstr "Komponen"
+
+msgctxt "OrderRestrictions|"
+msgid "Order Restricted Hypotheses"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid ""
+"Enter each restriction of one hypothesis on a new line, e.g., \n"
+"factorLow == factorMid\n"
+"factorMid < factorHigh\n"
+"where 'factor' is the factor (or covariate) name and 'Low'/'Mid'/'High' are "
+"the factor level names.\n"
+"Click on the 'plus' icon to add more hypotheses. \n"
+"Click the information icon for more examples."
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Syntax settings"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Show available coefficients"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Set for all models"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Model summary"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Marginal means"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Informed hypothesis tests"
+msgstr ""
+
+#, qt-format
+msgctxt "OrderRestrictions|"
+msgid "Summary for %1"
+msgstr ""
+
+#, qt-format
+msgctxt "OrderRestrictions|"
+msgid "Marginal means for %1"
+msgstr ""
+
+#, qt-format
+msgctxt "OrderRestrictions|"
+msgid "Informed hypothesis tests for %1"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Complement model"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Unconstrained model"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Add to comparison"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Add weight ratios"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Reference model"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Relative weights matrix"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Compare model coefficients"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Highlight active restrictions"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Uncertainty quantification"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Heterogeneity correction"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Bootstrapping"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Samples"
+msgstr "Sampel"
+
+msgctxt "OrderRestrictions|"
+msgid "Confidence intervals"
+msgstr "Interval kepercayaan"
+
+msgctxt "OrderRestrictions|"
+msgid "Terms"
+msgstr ""
+
+msgctxt "PostHocTests|"
+msgid "Post Hoc Tests"
+msgstr "Uji Pos Hoc"
+
+msgctxt "PostHocTests|"
+msgid "Correction"
+msgstr "Koreksi"
+
+msgctxt "PostHocTests|"
+msgid "Null control"
+msgstr "Kontrol nol"
+
+msgctxt "SingleModelInference|"
+msgid "Single Model Inference"
+msgstr "Inferensi Model Tunggal"
+
+msgctxt "SingleModelInference|"
+msgid "Components"
+msgstr "Komponen"
+
+msgctxt "SingleModelInference|"
+msgid "Specific Model Terms"
+msgstr ""
+
+msgctxt "SingleModelInference|"
+msgid "Tables"
+msgstr "Tabel"
+
+msgctxt "SingleModelInference|"
+msgid "Estimates"
+msgstr "Estimasi"
+
+msgctxt "SingleModelInference|"
+msgid "R²"
+msgstr "R²"
+
+msgctxt "SingleModelInference|"
+msgid "Plots"
+msgstr "Plot"
+
+msgctxt "SingleModelInference|"
+msgid "Marginal posteriors"
+msgstr "Posterior marjinal"
+
+msgctxt "SingleModelInference|"
+msgid "Group levels in single plot"
+msgstr ""
+
+msgctxt "SingleModelInference|"
+msgid "Individual plot per level"
+msgstr "Plot individual per level"
+
+msgctxt "SingleModelInference|"
+msgid "Q-Q plot of residuals"
+msgstr ""
+
+msgctxt "SingleModelInference|"
+msgid "Posterior R²"
+msgstr "R² posterior"
+
+msgctxt "AssumptionChecks|"
+msgid "Assumption Checks"
+msgstr "Pemeriksaan Asumsi"
+
+msgctxt "AssumptionChecks|"
+msgid "Homogeneity tests"
+msgstr "Uji homogenitas"
+
+msgctxt "AssumptionChecks|"
+msgid "Homogeneity corrections"
+msgstr "Koreksi homogenitas"
+
+msgctxt "AssumptionChecks|"
+msgid "None"
+msgstr "Tidak ada"
+
+#, fuzzy
+msgctxt "AssumptionChecks|"
+msgid "Brown-Forsythe"
+msgstr "Brown-Forsythe"
+
+#, fuzzy
+msgctxt "AssumptionChecks|"
+msgid "Welch"
+msgstr "Welch"
+
+msgctxt "AssumptionChecks|"
+msgid "Q-Q plot of residuals"
+msgstr ""
+
+msgctxt "Contrasts|"
+msgid "Contrasts"
+msgstr "Kontras"
+
+msgctxt "Contrasts|"
+msgid "Confidence intervals"
+msgstr "Interval kepercayaan"
+
+msgctxt "DescriptivePlots|"
+msgid "Descriptives Plots"
+msgstr "Plot Deskriptif"
+
+msgctxt "DescriptivePlots|"
+msgid "Factors"
+msgstr "Faktor"
+
+msgctxt "DescriptivePlots|"
+msgid "Horizontal Axis"
+msgstr "Aksis Horizontal"
+
+msgctxt "DescriptivePlots|"
+msgid "Separate Lines"
+msgstr "Garis Terpisah"
+
+msgctxt "DescriptivePlots|"
+msgid "Separate Plots"
+msgstr "Plot Terpisah"
+
+msgctxt "DescriptivePlots|"
+msgid "Display"
+msgstr "Tampilkan"
+
+msgctxt "DescriptivePlots|"
+msgid "Confidence interval"
+msgstr "Interval kepercayaan"
+
+msgctxt "DescriptivePlots|"
+msgid "Standard error"
+msgstr "Galat baku"
+
+msgctxt "Display|"
+msgid "Display"
+msgstr "Tampilkan"
+
+msgctxt "Display|"
+msgid "Descriptive statistics"
+msgstr "Statistik deskriptif"
+
+msgctxt "Display|"
+msgid "Estimates of effect size"
+msgstr "Estimasi besaran efek"
+
+msgctxt "Display|"
+msgid "η²"
+msgstr "η²"
+
+msgctxt "Display|"
+msgid "partial η²"
+msgstr "η² parsial"
+
+msgctxt "Display|"
+msgid "general η²"
+msgstr "η² umum"
+
+msgctxt "Display|"
+msgid "ω²"
+msgstr "ω²"
+
+msgctxt "Display|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Rasio-p maksimum Vovk-Sellke"
+
+msgctxt "MarginalMeans|"
+msgid "Marginal Means"
+msgstr "Rerata Marjinal"
+
+msgctxt "MarginalMeans|"
+msgid "From"
+msgstr "Dari"
+
+msgctxt "MarginalMeans|"
+msgid "bootstraps"
+msgstr "bootstrap"
+
+msgctxt "MarginalMeans|"
+msgid "Compare marginal means to 0"
+msgstr ""
+
+msgctxt "MarginalMeans|"
+msgid "Confidence interval adjustment"
+msgstr "Penyesuaian interval kepercayaan"
+
+msgctxt "MarginalMeans|"
+msgid "None"
+msgstr "Tidak ada"
+
+msgctxt "Models|"
+msgid "Model"
+msgstr "Model"
+
+msgctxt "Models|"
+msgid "Components"
+msgstr "Komponen"
+
+msgctxt "Models|"
+msgid "Model Terms"
+msgstr "Ketentuan Model"
+
+msgctxt "Nonparametrics|"
+msgid "Nonparametrics"
+msgstr "Nonparametrik"
+
+msgctxt "Nonparametrics|"
+msgid "Kruskal-Wallis Test"
+msgstr "Uji Kruskal-Wallis"
+
+msgctxt "PostHoc|"
+msgid "Post Hoc Tests"
+msgstr "Uji Pos Hoc"
+
+msgctxt "PostHoc|"
+msgid "Type"
+msgstr "Tipe"
+
+msgctxt "PostHoc|"
+msgid "Standard"
+msgstr "Standar"
+
+msgctxt "PostHoc|"
+msgid "From"
+msgstr "Dari"
+
+msgctxt "PostHoc|"
+msgid "bootstraps"
+msgstr "bootstrap"
+
+msgctxt "PostHoc|"
+msgid "Effect size"
+msgstr "Besaran efek"
+
+msgctxt "PostHoc|"
+msgid "Games-Howell"
+msgstr "Games-Howell"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Dunnett"
+msgstr "Dunnett"
+
+msgctxt "PostHoc|"
+msgid "Correction"
+msgstr "Koreksi"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Tukey"
+msgstr "Tukey"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Scheffé"
+msgstr "Scheffé"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Bonferroni"
+msgstr "Bonferroni"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Holm"
+msgstr "Holm"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Šidák"
+msgstr "Šidák"
+
+msgctxt "PostHocDisplay|"
+msgid "Display"
+msgstr "Tampilkan"
+
+msgctxt "PostHocDisplay|"
+msgid "Confidence intervals"
+msgstr "Interval kepercayaan"
+
+msgctxt "SimpleMainEffects|"
+msgid "Simple Main Effects"
+msgstr "Efek Utama Sederhana"
+
+msgctxt "SimpleMainEffects|"
+msgid "Factors"
+msgstr "Faktor"
+
+msgctxt "SimpleMainEffects|"
+msgid "Simple Effect Factor"
+msgstr "Faktor Efek Sederhana"
+
+msgctxt "SimpleMainEffects|"
+msgid "Moderator Factor 1"
+msgstr "Moderator Faktor 1"
+
+msgctxt "SimpleMainEffects|"
+msgid "Moderator Factor 2"
+msgstr "Moderator Faktor 2"
+
+msgctxt "SumOfSquares|"
+msgid "Sum of squares"
+msgstr "Jumlah kuadrat"
+
+#, qt-format
+msgctxt "SumOfSquares|"
+msgid "Type %1"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Coefficient Prior"
+msgstr "Koefisien Sebelum"
+
+msgctxt "AdditionalOptions|"
+msgid "Integration Method"
+msgstr "Metode Integrasi"
+
+msgctxt "AdditionalOptions|"
+msgid "Automatic"
+msgstr "Otomatis"
+
+msgctxt "AdditionalOptions|"
+msgid "Laplace approximation"
+msgstr ""
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "Label y-axis"
+msgstr "Label aksis-y"
+
+msgctxt "DefaultOptions|"
+msgid "Limit No. Models Shown"
+msgstr ""
+
+msgctxt "DefaultOptions|"
+msgid "No"
+msgstr "Tidak"
+
+msgctxt "DefaultOptions|"
+msgid "Yes, show best"
+msgstr "Ya, tunjukkan yang terbaik"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Pool error term for follow-up tests"
+msgstr ""
+
+msgctxt "Contrasts|"
+msgid "Pool error term for follow-up tests"
+msgstr ""
+
+msgctxt "MarginalMeans|"
+msgid "Pool error term for follow-up tests"
+msgstr ""
+
+msgctxt "BarPlots|"
+msgid "Bar Plots"
+msgstr ""
+
+#, fuzzy
+msgctxt "BarPlots|"
+msgid "Factors"
+msgstr "Faktor"
+
+#, fuzzy
+msgctxt "BarPlots|"
+msgid "Horizontal Axis"
+msgstr "Aksis Horizontal"
+
+#, fuzzy
+msgctxt "BarPlots|"
+msgid "Separate Plots"
+msgstr "Plot Terpisah"
+
+#, fuzzy
+msgctxt "BarPlots|"
+msgid "Display"
+msgstr "Tampilkan"
+
+#, fuzzy
+msgctxt "BarPlots|"
+msgid "Confidence interval"
+msgstr "Interval kepercayaan"
+
+#, fuzzy
+msgctxt "BarPlots|"
+msgid "Credible interval"
+msgstr "Interval kredibel"
+
+#, fuzzy
+msgctxt "BarPlots|"
+msgid "Standard error"
+msgstr "Galat baku"
+
+msgctxt "BarPlots|"
+msgid "Fix horizontal axis to 0"
+msgstr ""
+
+#, fuzzy
+msgctxt "Nonparametrics|"
+msgid "Estimates of effect size"
+msgstr "Estimasi besaran efek"
+
+msgctxt "Nonparametrics|"
+msgid "ε²"
+msgstr ""
+
+#, fuzzy
+msgctxt "Nonparametrics|"
+msgid "η²"
+msgstr "η²"
+
+msgctxt "Nonparametrics|"
+msgid "Confidence"
+msgstr ""
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Q-Q plot of residuals"
+msgstr ""
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Conditional comparisons for interactions"
+msgstr ""
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Normalize error bars"
+msgstr ""
+
+msgctxt "DescriptivePlots|"
+msgid "Normalize error bars"
+msgstr ""
+
+msgctxt "Display|"
+msgid "partial ω²"
+msgstr ""
+
+#, fuzzy
+msgctxt "Display|"
+msgid "Confidence intervals"
+msgstr "Interval kepercayaan"
+
+msgctxt "Nonparametrics|"
+msgid "Dunn's post hoc tests"
+msgstr ""
+
+msgctxt "PostHoc|"
+msgid "Conditional comparisons for interactions"
+msgstr ""
+
+msgctxt "PostHocDisplay|"
+msgid "Flag significant comparisons"
+msgstr ""
+
+msgctxt "PostHocDisplay|"
+msgid "Letter-based grouping table"
+msgstr ""
+
+msgctxt "PostHocDisplay|"
+msgid "α-level:"
+msgstr ""
+
+msgctxt "BarPlots|"
+msgid "Error bars"
+msgstr ""
+
+msgctxt "DescriptivePlots|"
+msgid "Error bars"
+msgstr ""
+
+msgctxt "Contrasts|"
+msgid "Effect size (cohen's d)"
+msgstr ""

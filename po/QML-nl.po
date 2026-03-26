@@ -1,0 +1,1265 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Language: nl\n"
+"X-Source-Language: American English\n"
+"X-Qt-Contexts: true\n"
+
+msgctxt "Description|"
+msgid "ANOVA"
+msgstr "ANOVA"
+
+msgctxt "Description|"
+msgid "Classical"
+msgstr "Klassiek"
+
+msgctxt "Description|"
+msgid "Repeated Measures ANOVA"
+msgstr "Herhaalde Metingen ANOVA"
+
+msgctxt "Description|"
+msgid "ANCOVA"
+msgstr "ANCOVA"
+
+msgctxt "Description|"
+msgid "MANOVA"
+msgstr "MANOVA"
+
+msgctxt "Description|"
+msgid "Bayesian"
+msgstr "Bayesiaans"
+
+msgctxt "Description|"
+msgid "Bayesian ANOVA"
+msgstr "Bayesiaanse ANOVA"
+
+msgctxt "Description|"
+msgid "Bayesian Repeated Measures ANOVA"
+msgstr "Bayesiaanse Herhaalde Metingen ANOVA"
+
+msgctxt "Description|"
+msgid "Bayesian ANCOVA"
+msgstr "Bayesiaanse ANCOVA"
+
+msgctxt "Ancova|"
+msgid "Dependent Variable"
+msgstr "Afhankelijke variabele"
+
+msgctxt "Ancova|"
+msgid "Fixed Factors"
+msgstr "Gefixeerde factoren"
+
+msgctxt "Ancova|"
+msgid "Random Factors"
+msgstr "Aselecte factoren"
+
+msgctxt "Ancova|"
+msgid "Covariates"
+msgstr "Covariaten"
+
+msgctxt "Ancova|"
+msgid "WLS Weights"
+msgstr "WLS gewichten"
+
+msgctxt "Ancova|"
+msgid "Factor covariate independence check"
+msgstr "Factor covariaat onafhankelijkheidscheck"
+
+msgctxt "AncovaBayesian|"
+msgid "Dependent Variable"
+msgstr "Afhankelijke variabele"
+
+msgctxt "AncovaBayesian|"
+msgid "Fixed Factors"
+msgstr "Gefixeerde factoren"
+
+msgctxt "AncovaBayesian|"
+msgid "Random Factors"
+msgstr "Aselecte factoren"
+
+msgctxt "AncovaBayesian|"
+msgid "Covariates"
+msgstr "Covariaten"
+
+msgctxt "Anova|"
+msgid "Dependent Variable"
+msgstr "Afhankelijke variabele"
+
+msgctxt "Anova|"
+msgid "Fixed Factors"
+msgstr "Gefixeerde factoren"
+
+msgctxt "Anova|"
+msgid "Random Factors"
+msgstr "Aselecte factoren"
+
+msgctxt "Anova|"
+msgid "WLS Weights"
+msgstr "WLS gewichten"
+
+msgctxt "AnovaBayesian|"
+msgid "Dependent Variable"
+msgstr "Afhankelijke variabele"
+
+msgctxt "AnovaBayesian|"
+msgid "Fixed Factors"
+msgstr "Gefixeerde factoren"
+
+msgctxt "AnovaBayesian|"
+msgid "Random Factors"
+msgstr "Aselecte factoren"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Repeated Measures Factors"
+msgstr "Herhaalde Meting Factoren"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Repeated Measures Cells"
+msgstr "Binnen-proefpersoon cellen"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Between Subject Factors"
+msgstr "Tussen-proefpersoon factoren"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Covariates"
+msgstr "Covariaten"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Model"
+msgstr "Model"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Repeated Measures Components"
+msgstr "Binnen-proefpersoon componenten"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Model Terms"
+msgstr "Modeltermen"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Between Subjects Components"
+msgstr "Tussen-proefpersoon componenten"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Model terms"
+msgstr "Modeltermen"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Assumption Checks"
+msgstr "Verificatie van aannames"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Sphericity tests"
+msgstr "Sfericiteitstoetsen"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Sphericity corrections"
+msgstr "Sfericiteitscorrecties"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "None"
+msgstr "Geen"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Greenhouse-Geisser"
+msgstr "Greenhouse-Geisser"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Huynh-Feldt"
+msgstr "Huynh-Feldt"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Homogeneity tests"
+msgstr "Toets voor homogeniteit"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Post Hoc Tests"
+msgstr "Post-hoc toetsen"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Effect size"
+msgstr "Effectgrootte"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Correction"
+msgstr "Correctie"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Holm"
+msgstr "Holm"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Bonferroni"
+msgstr "Bonferroni"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Tukey"
+msgstr "Tukey"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Factors"
+msgstr "Factoren"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Label y-axis"
+msgstr "Label y-as"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Average across unused RM factors"
+msgstr "Gemiddelde over ongebruikte BP-factoren"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Pool error terms"
+msgstr "Voeg fouttermen samen"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Nonparametrics"
+msgstr "Verdelingsvrije toetsen"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "RM Factor"
+msgstr "BP factor"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Optional Grouping Factor"
+msgstr "Tussen factor (optioneel)"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Conover's post hoc tests"
+msgstr "Conover's post-hoc toetsen"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "Repeated Measures Factors"
+msgstr "Herhaalde Meting Factoren"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "Repeated Measures Cells"
+msgstr "binnen-proefpersoon cellen"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "Between Subject Factors"
+msgstr "Tussen-proefpersoon factoren"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "Covariates"
+msgstr "Covariaten"
+
+msgctxt "Manova|"
+msgid "Dependent Variables"
+msgstr "Afhankelijke variabelen"
+
+msgctxt "Manova|"
+msgid "Fixed Factors"
+msgstr "Gefixeerde factoren"
+
+msgctxt "Manova|"
+msgid "Random Factors"
+msgstr "Aselecte factoren"
+
+msgctxt "Manova|"
+msgid "Model"
+msgstr "Model"
+
+msgctxt "Manova|"
+msgid "Components"
+msgstr "Componenten"
+
+msgctxt "Manova|"
+msgid "Model Terms"
+msgstr "Modeltermen"
+
+msgctxt "Manova|"
+msgid "Include intercept"
+msgstr "Voeg intercept toe"
+
+msgctxt "Manova|"
+msgid "Additional Options"
+msgstr "Aanvullende opties"
+
+msgctxt "Manova|"
+msgid "Test"
+msgstr "Toets"
+
+msgctxt "Manova|"
+msgid "Pillai"
+msgstr "Pillai"
+
+msgctxt "Manova|"
+msgid "Wilks"
+msgstr "Wilks"
+
+msgctxt "Manova|"
+msgid "Hotelling-Lawley"
+msgstr "Hotelling-Lawley"
+
+msgctxt "Manova|"
+msgid "Roy"
+msgstr "Roy"
+
+msgctxt "Manova|"
+msgid "Assumption Checks"
+msgstr "Verificatie van aannames"
+
+msgctxt "Manova|"
+msgid "Homogeneity of covariance matrices"
+msgstr "Homogeniteit van covariantiematrices"
+
+msgctxt "Manova|"
+msgid "Multivariate normality"
+msgstr "Multivariate normaliteit"
+
+msgctxt "Manova|"
+msgid "Display"
+msgstr "Weergeven"
+
+msgctxt "Manova|"
+msgid "ANOVA tables"
+msgstr "ANOVA tabellen"
+
+msgctxt "Manova|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Vovk-Sellke maximum p-ratio"
+
+msgctxt "RainCloudPlots|"
+msgid "Raincloud Plots"
+msgstr "Raincloud Plots"
+
+msgctxt "RainCloudPlots|"
+msgid "Factors"
+msgstr "Factoren"
+
+msgctxt "RainCloudPlots|"
+msgid "Horizontal Axis"
+msgstr "Horizontale as"
+
+msgctxt "RainCloudPlots|"
+msgid "Separate Plots"
+msgstr "Aparte grafieken"
+
+msgctxt "RainCloudPlots|"
+msgid "Horizontal display"
+msgstr "Horizontale weergave"
+
+msgctxt "RainCloudPlots|"
+msgid "Label y-axis"
+msgstr "Label y-as"
+
+msgctxt "Description|"
+msgid "Evaluate the difference between multiple means"
+msgstr "Evalueer het verschil tussen meerdere gemiddelden"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Scheffé"
+msgstr "Scheffé"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "RM Factor"
+msgstr "BP factor"
+
+msgctxt "OrderRestrictions|"
+msgid "Model 1"
+msgstr "Model 1"
+
+msgctxt "OrderRestrictions|"
+msgid "Click to learn more about the syntax for order restrictions."
+msgstr "Klik om meer te leren over de syntax voor de orderbeperkingen."
+
+msgctxt "OrderRestrictions|"
+msgid "Include intercept"
+msgstr "Voeg intercept toe"
+
+msgctxt "OrderRestrictions|"
+msgid "Model comparison"
+msgstr "Modelvergelijking"
+
+msgctxt "OrderRestrictions|"
+msgid "None"
+msgstr "Geen"
+
+msgctxt "OrderRestrictions|"
+msgid "HC0"
+msgstr "HC0"
+
+msgctxt "OrderRestrictions|"
+msgid "HC1"
+msgstr "HC1"
+
+msgctxt "OrderRestrictions|"
+msgid "HC2"
+msgstr "HC2"
+
+msgctxt "OrderRestrictions|"
+msgid "HC3"
+msgstr "HC3"
+
+msgctxt "OrderRestrictions|"
+msgid "HC4"
+msgstr "HC4"
+
+msgctxt "OrderRestrictions|"
+msgid "HC4m"
+msgstr "HC4m"
+
+msgctxt "OrderRestrictions|"
+msgid "HC5"
+msgstr "HC5"
+
+msgctxt "OrderRestrictions|"
+msgid "Restricted Marginal Means"
+msgstr "Beperkte Marginale Gemiddelden"
+
+msgctxt "OrderRestrictions|"
+msgid ""
+"Ctrl + Enter to apply. Click on the blue button above for help on the "
+"restriction syntax"
+msgstr ""
+"Ctrl + Enter om toe te passen. Klik op de blauwe knop hierboven voor hulp "
+"bij het specificeren van de beperkingen"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid ""
+"This analysis was created with an older version of JASP (or a dynamic "
+"module). Since then, the model specification of the Bayesian Repeated "
+"Measures ANOVA has changed. By default, all models now include random slopes "
+"for all but the highest order repeated-measures interaction to avoid "
+"discrepancies with the frequentist repeated measures ANOVA."
+msgstr ""
+"Deze analyse is gemaakt met een oudere versie van JASP (of een dynamische "
+"module). Sindsdien is de modelspecificatie van de Bayesiaanse Repeated "
+"Measures ANOVA veranderd. Standaard bevatten alle modellen nu willekeurige "
+"hellingen voor alle termen, behalve de interactie van de hoogste orde met "
+"herhaalde metingen, om discrepanties met de frequentistische herhaalde "
+"maatregelen ANOVA te voorkomen."
+
+msgctxt "AdditionalOptions|"
+msgid "Additional Options"
+msgstr "Aanvullende Opties"
+
+msgctxt "AdditionalOptions|"
+msgid "Specify Prior on Coefficients"
+msgstr "Specificeer Prior voor Coëfficiënten"
+
+msgctxt "AdditionalOptions|"
+msgid "For fixed and random terms"
+msgstr "Voor gefixeerde en aselecte termen"
+
+msgctxt "AdditionalOptions|"
+msgid "For each term individually"
+msgstr "Voor elke term afzonderlijk"
+
+msgctxt "AdditionalOptions|"
+msgid "r scale fixed effects"
+msgstr "r schaal gefixeerde effecten"
+
+msgctxt "AdditionalOptions|"
+msgid "r scale random effects"
+msgstr "r schaal aselecte effecten"
+
+msgctxt "AdditionalOptions|"
+msgid "r scale covariates"
+msgstr "r schaal covariaten"
+
+msgctxt "AdditionalOptions|"
+msgid "Numerical Accuracy"
+msgstr "Numerieke Precisie"
+
+msgctxt "AdditionalOptions|"
+msgid "Auto"
+msgstr "Auto"
+
+msgctxt "AdditionalOptions|"
+msgid "Manual"
+msgstr "Handmatig"
+
+msgctxt "AdditionalOptions|"
+msgid "No. samples"
+msgstr "Aantal steekproeven"
+
+msgctxt "AdditionalOptions|"
+msgid "Posterior Samples"
+msgstr "Posterior Trekkingen"
+
+msgctxt "AdditionalOptions|"
+msgid "Legacy results"
+msgstr "Legacy resultaten"
+
+msgctxt "AdditionalOptions|"
+msgid ""
+"When checked, the random slopes of repeated measures factors are omitted as "
+"in JASP <=0.16. Omitting the random slopes may yield completely different "
+"results from the frequentist ANOVA."
+msgstr ""
+"Indien aangevinkt, worden de willekeurige hellingen van factoren met "
+"herhaalde metingen weggelaten zoals werd gedaan in JASP <=0.16. Het weglaten "
+"van de willekeurige hellingen kan totaal andere resultaten opleveren dan de "
+"frequentistische ANOVA."
+
+msgctxt "AdditionalOptions|"
+msgid "Hide nuisance in model"
+msgstr "Verberg ruis in model"
+
+msgctxt "AdditionalOptions|"
+msgid ""
+"When checked, the nuisance parameters common to all models are omitted from "
+"the model specification."
+msgstr ""
+"Indien aangevinkt, worden de ruisparameters die voor alle modellen gelden, "
+"weggelaten uit de modelspecificatie."
+
+msgctxt "AdditionalOptions|"
+msgid "Enforce the Principle of Marginality"
+msgstr "Handhaaf het Principe van Marginaliteit"
+
+msgctxt "AdditionalOptions|"
+msgid "For fixed effects"
+msgstr "Voor gefixeerde effecten"
+
+msgctxt "AdditionalOptions|"
+msgid "For random slopes"
+msgstr "Voor willekeurige hellingen"
+
+msgctxt "AdditionalOptions|"
+msgid "Model Prior"
+msgstr "Model Prior"
+
+msgctxt "AdditionalOptions|"
+msgid "Uniform"
+msgstr "Uniform"
+
+msgctxt "AdditionalOptions|"
+msgid "Beta binomial"
+msgstr "Beta binomiaal"
+
+msgctxt "AdditionalOptions|"
+msgid "a"
+msgstr "a"
+
+msgctxt "AdditionalOptions|"
+msgid "b"
+msgstr "b"
+
+msgctxt "AdditionalOptions|"
+msgid "Wilson"
+msgstr "Wilson"
+
+msgctxt "AdditionalOptions|"
+msgid "λ"
+msgstr "λ"
+
+msgctxt "AdditionalOptions|"
+msgid "Castillo"
+msgstr "Castillo"
+
+msgctxt "AdditionalOptions|"
+msgid "u"
+msgstr "u"
+
+msgctxt "AdditionalOptions|"
+msgid "Bernoulli"
+msgstr "Bernoulli"
+
+msgctxt "AdditionalOptions|"
+msgid "p"
+msgstr "p"
+
+msgctxt "AdditionalOptions|"
+msgid "Custom"
+msgstr "Aangepast"
+
+msgctxt "AdditionalOptions|"
+msgid "Term"
+msgstr "Term"
+
+msgctxt "AdditionalOptions|"
+msgid "Prior incl. prob."
+msgstr "Prior incl. waarschijnlijkheid"
+
+msgctxt "AdditionalOptions|"
+msgid "r-scale"
+msgstr "r-schaal"
+
+msgctxt "BayesFactorOrder|"
+msgid "Order"
+msgstr "Volgorde"
+
+msgctxt "BayesFactorOrder|"
+msgid "Compare to best model"
+msgstr "Vergelijk met beste model"
+
+msgctxt "BayesFactorOrder|"
+msgid "Compare to null model"
+msgstr "Vergelijk met het nulmodel"
+
+msgctxt "DefaultOptions|"
+msgid "Tables"
+msgstr "Tabellen"
+
+msgctxt "DefaultOptions|"
+msgid "Effects"
+msgstr "Effecten"
+
+msgctxt "DefaultOptions|"
+msgid "Across all models"
+msgstr "Over alle modellen"
+
+msgctxt "DefaultOptions|"
+msgid "Across matched models"
+msgstr "Over gematchte modellen"
+
+msgctxt "DefaultOptions|"
+msgid "Estimates"
+msgstr "Schattingen"
+
+msgctxt "DefaultOptions|"
+msgid "Model averaged R²"
+msgstr "Model gemiddelde R²"
+
+msgctxt "DefaultOptions|"
+msgid "Descriptives"
+msgstr "Beschrijvende statistiek"
+
+msgctxt "DefaultOptions|"
+msgid "Credible interval"
+msgstr "Geloofwaardigheidsinterval"
+
+msgctxt "DefaultOptions|"
+msgid "Order"
+msgstr "Volgorde"
+
+msgctxt "DefaultOptions|"
+msgid "Compare to best model"
+msgstr "Vergelijk met beste model"
+
+msgctxt "DefaultOptions|"
+msgid "Compare to null model"
+msgstr "Vergelijk met nulmodel"
+
+msgctxt "DefaultOptions|"
+msgid "Plots"
+msgstr "Grafieken"
+
+msgctxt "DefaultOptions|"
+msgid "Model averaged posteriors"
+msgstr "Model gemiddelde posteriors"
+
+msgctxt "DefaultOptions|"
+msgid "Group levels in single plot"
+msgstr "Groepniveaus in enkele grafiek"
+
+msgctxt "DefaultOptions|"
+msgid "Individual plot per level"
+msgstr "Individuele grafiek per niveau"
+
+msgctxt "DefaultOptions|"
+msgid "Q-Q plot of residuals"
+msgstr "Q-Q grafiek van residuen"
+
+msgctxt "DefaultOptions|"
+msgid "Posterior R²"
+msgstr "Posterior R²"
+
+msgctxt "DescriptivesPlots|"
+msgid "Descriptives Plots"
+msgstr "Beschrijvende Diagrammen"
+
+msgctxt "DescriptivesPlots|"
+msgid "Factors"
+msgstr "Factoren"
+
+msgctxt "DescriptivesPlots|"
+msgid "Horizontal Axis"
+msgstr "Horizontale As"
+
+msgctxt "DescriptivesPlots|"
+msgid "Separate Lines"
+msgstr "Aparte Lijnen"
+
+msgctxt "DescriptivesPlots|"
+msgid "Separate Plots"
+msgstr "Aparte Grafieken"
+
+msgctxt "DescriptivesPlots|"
+msgid "Display"
+msgstr "Weergeven"
+
+msgctxt "DescriptivesPlots|"
+msgid "Credible interval"
+msgstr "Geloofwaardigheidsinterval"
+
+msgctxt "ModelTerms|"
+msgid "Model"
+msgstr "Model"
+
+msgctxt "ModelTerms|"
+msgid "Components"
+msgstr "Componenten"
+
+msgctxt "OrderRestrictions|"
+msgid "Order Restricted Hypotheses"
+msgstr "Orderbeperkte Hypothesen"
+
+msgctxt "OrderRestrictions|"
+msgid ""
+"Enter each restriction of one hypothesis on a new line, e.g., \n"
+"factorLow == factorMid\n"
+"factorMid < factorHigh\n"
+"where 'factor' is the factor (or covariate) name and 'Low'/'Mid'/'High' are "
+"the factor level names.\n"
+"Click on the 'plus' icon to add more hypotheses. \n"
+"Click the information icon for more examples."
+msgstr ""
+"Voer elke beperking van een hypothese in op een nieuwe regel, bijv, \n"
+"factorLaag == factorMid\n"
+"factorMid < factorHoog\n"
+"waarbij 'factor' de naam van de factor (of covariaat) is en "
+"'Laag'/'Midden'/'Hoog' de namen van de factorniveaus zijn.\n"
+"Klik op het 'plus'-pictogram om meer hypothesen toe te voegen. \n"
+"Klik op het informatie-pictogram voor meer voorbeelden."
+
+msgctxt "OrderRestrictions|"
+msgid "Syntax settings"
+msgstr "Syntaxinstellingen"
+
+msgctxt "OrderRestrictions|"
+msgid "Show available coefficients"
+msgstr "Toon beschikbare coëfficiënten"
+
+msgctxt "OrderRestrictions|"
+msgid "Set for all models"
+msgstr "Instellen voor alle modellen"
+
+msgctxt "OrderRestrictions|"
+msgid "Model summary"
+msgstr "Modelsamenvatting"
+
+msgctxt "OrderRestrictions|"
+msgid "Marginal means"
+msgstr "Marginale gemiddelden"
+
+msgctxt "OrderRestrictions|"
+msgid "Informed hypothesis tests"
+msgstr "Geïnformeerde hypothesetoetsen"
+
+#, qt-format
+msgctxt "OrderRestrictions|"
+msgid "Summary for %1"
+msgstr "Samenvatting voor %1"
+
+#, qt-format
+msgctxt "OrderRestrictions|"
+msgid "Marginal means for %1"
+msgstr "Marginale gemiddelden voor %1"
+
+#, qt-format
+msgctxt "OrderRestrictions|"
+msgid "Informed hypothesis tests for %1"
+msgstr "Geïnformeerde hypothesetoetsen voor %1"
+
+msgctxt "OrderRestrictions|"
+msgid "Complement model"
+msgstr "Complementair model"
+
+msgctxt "OrderRestrictions|"
+msgid "Unconstrained model"
+msgstr "Niet-beperkt model"
+
+msgctxt "OrderRestrictions|"
+msgid "Add to comparison"
+msgstr "Toevoegen aan vergelijking"
+
+msgctxt "OrderRestrictions|"
+msgid "Add weight ratios"
+msgstr "Gewichtsverhoudingen toevoegen"
+
+msgctxt "OrderRestrictions|"
+msgid "Reference model"
+msgstr "Referentiemodel"
+
+msgctxt "OrderRestrictions|"
+msgid "Relative weights matrix"
+msgstr "Matrix van relatieve gewichten"
+
+msgctxt "OrderRestrictions|"
+msgid "Compare model coefficients"
+msgstr "Modelcoëfficiënten vergelijken"
+
+msgctxt "OrderRestrictions|"
+msgid "Highlight active restrictions"
+msgstr "Markeer actieve beperkingen"
+
+msgctxt "OrderRestrictions|"
+msgid "Uncertainty quantification"
+msgstr "Onzekerheidskwantificering"
+
+msgctxt "OrderRestrictions|"
+msgid "Heterogeneity correction"
+msgstr "Heterogeniteitscorrectie"
+
+msgctxt "OrderRestrictions|"
+msgid "Bootstrapping"
+msgstr "Bootstrapping"
+
+msgctxt "OrderRestrictions|"
+msgid "Samples"
+msgstr "Trekkingen"
+
+msgctxt "OrderRestrictions|"
+msgid "Confidence intervals"
+msgstr "Betrouwbaarheidsintervallen"
+
+msgctxt "OrderRestrictions|"
+msgid "Terms"
+msgstr "Termen"
+
+msgctxt "PostHocTests|"
+msgid "Post Hoc Tests"
+msgstr "Post-hoc toetsen"
+
+msgctxt "PostHocTests|"
+msgid "Correction"
+msgstr "Correctie"
+
+msgctxt "PostHocTests|"
+msgid "Null control"
+msgstr "Nulcontrole"
+
+msgctxt "SingleModelInference|"
+msgid "Single Model Inference"
+msgstr "Inferentie voor één model"
+
+msgctxt "SingleModelInference|"
+msgid "Components"
+msgstr "Componenten"
+
+msgctxt "SingleModelInference|"
+msgid "Specific Model Terms"
+msgstr "Specifieke Modeltermen"
+
+msgctxt "SingleModelInference|"
+msgid "Tables"
+msgstr "Tabellen"
+
+msgctxt "SingleModelInference|"
+msgid "Estimates"
+msgstr "Schattingen"
+
+msgctxt "SingleModelInference|"
+msgid "R²"
+msgstr "R²"
+
+msgctxt "SingleModelInference|"
+msgid "Plots"
+msgstr "Grafieken"
+
+msgctxt "SingleModelInference|"
+msgid "Marginal posteriors"
+msgstr "Marginale posteriors"
+
+msgctxt "SingleModelInference|"
+msgid "Group levels in single plot"
+msgstr "Groepniveaus in enkele grafiek"
+
+msgctxt "SingleModelInference|"
+msgid "Individual plot per level"
+msgstr "Individuele grafiek per niveau"
+
+msgctxt "SingleModelInference|"
+msgid "Q-Q plot of residuals"
+msgstr "Q-Q grafiek van residuen"
+
+msgctxt "SingleModelInference|"
+msgid "Posterior R²"
+msgstr "Posterior R²"
+
+msgctxt "AssumptionChecks|"
+msgid "Assumption Checks"
+msgstr "Verificatie van Aannames"
+
+msgctxt "AssumptionChecks|"
+msgid "Homogeneity tests"
+msgstr "Toets voor homogeniteit"
+
+msgctxt "AssumptionChecks|"
+msgid "Homogeneity corrections"
+msgstr "Homogeniteitscorrecties"
+
+msgctxt "AssumptionChecks|"
+msgid "None"
+msgstr "Geen"
+
+msgctxt "AssumptionChecks|"
+msgid "Brown-Forsythe"
+msgstr "Brown-Forsythe"
+
+msgctxt "AssumptionChecks|"
+msgid "Welch"
+msgstr "Welch"
+
+msgctxt "AssumptionChecks|"
+msgid "Q-Q plot of residuals"
+msgstr "Q-Q grafiek van residuen"
+
+msgctxt "Contrasts|"
+msgid "Contrasts"
+msgstr "Contrasten"
+
+msgctxt "Contrasts|"
+msgid "Confidence intervals"
+msgstr "Betrouwbaarheidsintervallen"
+
+msgctxt "DescriptivePlots|"
+msgid "Descriptives Plots"
+msgstr "Beschrijvende Diagrammen"
+
+msgctxt "DescriptivePlots|"
+msgid "Factors"
+msgstr "Factoren"
+
+msgctxt "DescriptivePlots|"
+msgid "Horizontal Axis"
+msgstr "Horizontale As"
+
+msgctxt "DescriptivePlots|"
+msgid "Separate Lines"
+msgstr "Aparte Lijnen"
+
+msgctxt "DescriptivePlots|"
+msgid "Separate Plots"
+msgstr "Aparte Grafieken"
+
+msgctxt "DescriptivePlots|"
+msgid "Display"
+msgstr "Weergeven"
+
+msgctxt "DescriptivePlots|"
+msgid "Confidence interval"
+msgstr "Betrouwbaarheidsinterval"
+
+msgctxt "DescriptivePlots|"
+msgid "Standard error"
+msgstr "Standaardfout"
+
+msgctxt "Display|"
+msgid "Display"
+msgstr "Weergeven"
+
+msgctxt "Display|"
+msgid "Descriptive statistics"
+msgstr "Beschrijvende statistieken"
+
+msgctxt "Display|"
+msgid "Estimates of effect size"
+msgstr "Schattingen van effectgrootte"
+
+msgctxt "Display|"
+msgid "η²"
+msgstr "η²"
+
+msgctxt "Display|"
+msgid "partial η²"
+msgstr "partiële η²"
+
+msgctxt "Display|"
+msgid "general η²"
+msgstr "algemene η²"
+
+msgctxt "Display|"
+msgid "ω²"
+msgstr "ω²"
+
+msgctxt "Display|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Vovk-Sellke maximum p-ratio"
+
+msgctxt "MarginalMeans|"
+msgid "Marginal Means"
+msgstr "Marginale gemiddelden"
+
+msgctxt "MarginalMeans|"
+msgid "From"
+msgstr "Van"
+
+msgctxt "MarginalMeans|"
+msgid "bootstraps"
+msgstr "bootstraps"
+
+msgctxt "MarginalMeans|"
+msgid "Compare marginal means to 0"
+msgstr "Vergelijk marginale gemiddelden met 0"
+
+msgctxt "MarginalMeans|"
+msgid "Confidence interval adjustment"
+msgstr "Betrouwbaarheidsinterval bijstelling"
+
+msgctxt "MarginalMeans|"
+msgid "None"
+msgstr "Geen"
+
+msgctxt "Models|"
+msgid "Model"
+msgstr "Model"
+
+msgctxt "Models|"
+msgid "Components"
+msgstr "Componenten"
+
+msgctxt "Models|"
+msgid "Model Terms"
+msgstr "Modeltermen"
+
+msgctxt "Nonparametrics|"
+msgid "Nonparametrics"
+msgstr "Verdelingsvrije toetsen"
+
+msgctxt "Nonparametrics|"
+msgid "Kruskal-Wallis Test"
+msgstr "Kruskal-Wallis Toets"
+
+msgctxt "PostHoc|"
+msgid "Post Hoc Tests"
+msgstr "Post-Hoc Toetsen"
+
+msgctxt "PostHoc|"
+msgid "Type"
+msgstr "Type"
+
+msgctxt "PostHoc|"
+msgid "Standard"
+msgstr "Standaard"
+
+msgctxt "PostHoc|"
+msgid "From"
+msgstr "Van"
+
+msgctxt "PostHoc|"
+msgid "bootstraps"
+msgstr "bootstraps"
+
+msgctxt "PostHoc|"
+msgid "Effect size"
+msgstr "Effectgrootte"
+
+msgctxt "PostHoc|"
+msgid "Games-Howell"
+msgstr "Games-Howell"
+
+msgctxt "PostHoc|"
+msgid "Dunnett"
+msgstr "Dunnett"
+
+msgctxt "PostHoc|"
+msgid "Correction"
+msgstr "Correctie"
+
+msgctxt "PostHoc|"
+msgid "Tukey"
+msgstr "Tukey"
+
+msgctxt "PostHoc|"
+msgid "Scheffé"
+msgstr "Scheffé"
+
+msgctxt "PostHoc|"
+msgid "Bonferroni"
+msgstr "Bonferroni"
+
+msgctxt "PostHoc|"
+msgid "Holm"
+msgstr "Holm"
+
+msgctxt "PostHoc|"
+msgid "Šidák"
+msgstr "Šidák"
+
+msgctxt "PostHocDisplay|"
+msgid "Display"
+msgstr "Weergeven"
+
+msgctxt "PostHocDisplay|"
+msgid "Confidence intervals"
+msgstr "Betrouwbaarheidsintervallen"
+
+msgctxt "SimpleMainEffects|"
+msgid "Simple Main Effects"
+msgstr "Eenvoudige Hoofdeffecten"
+
+msgctxt "SimpleMainEffects|"
+msgid "Factors"
+msgstr "Factoren"
+
+msgctxt "SimpleMainEffects|"
+msgid "Simple Effect Factor"
+msgstr "Eenvoudige Effectfactor"
+
+msgctxt "SimpleMainEffects|"
+msgid "Moderator Factor 1"
+msgstr "Moderatorfactor 1"
+
+msgctxt "SimpleMainEffects|"
+msgid "Moderator Factor 2"
+msgstr "Moderatorfactor 2"
+
+msgctxt "SumOfSquares|"
+msgid "Sum of squares"
+msgstr "Kwadratensom"
+
+#, qt-format
+msgctxt "SumOfSquares|"
+msgid "Type %1"
+msgstr "Type %1"
+
+msgctxt "AdditionalOptions|"
+msgid "Coefficient Prior"
+msgstr "Coëfficiënt Prior"
+
+msgctxt "AdditionalOptions|"
+msgid "Integration Method"
+msgstr "Integratiemethode"
+
+msgctxt "AdditionalOptions|"
+msgid "Automatic"
+msgstr "Automatisch"
+
+msgctxt "AdditionalOptions|"
+msgid "Laplace approximation"
+msgstr "Laplace-benadering"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "Label y-axis"
+msgstr "Label y-as"
+
+msgctxt "DefaultOptions|"
+msgid "Limit No. Models Shown"
+msgstr "Beperk Aantal Weergegeven Modellen"
+
+msgctxt "DefaultOptions|"
+msgid "No"
+msgstr "Nee"
+
+msgctxt "DefaultOptions|"
+msgid "Yes, show best"
+msgstr "Ja, beste"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Pool error term for follow-up tests"
+msgstr "Foutterm samenvoegen voor vervolgtests"
+
+msgctxt "Contrasts|"
+msgid "Pool error term for follow-up tests"
+msgstr "Foutterm samenvoegen voor vervolgtests"
+
+msgctxt "MarginalMeans|"
+msgid "Pool error term for follow-up tests"
+msgstr "Foutterm samenvoegen voor vervolgtests"
+
+msgctxt "BarPlots|"
+msgid "Bar Plots"
+msgstr "Staafdiagrammen"
+
+msgctxt "BarPlots|"
+msgid "Factors"
+msgstr "Factoren"
+
+msgctxt "BarPlots|"
+msgid "Horizontal Axis"
+msgstr "Horizontale As"
+
+msgctxt "BarPlots|"
+msgid "Separate Plots"
+msgstr "Afzonderlijke Grafieken"
+
+msgctxt "BarPlots|"
+msgid "Display"
+msgstr "Weergeven"
+
+msgctxt "BarPlots|"
+msgid "Confidence interval"
+msgstr "Betrouwbaarheidsinterval"
+
+msgctxt "BarPlots|"
+msgid "Credible interval"
+msgstr "Geloofwaardigheidsinterval"
+
+msgctxt "BarPlots|"
+msgid "Standard error"
+msgstr "Standaardfout"
+
+msgctxt "BarPlots|"
+msgid "Fix horizontal axis to 0"
+msgstr "Zet horizontale as vast op 0"
+
+msgctxt "Nonparametrics|"
+msgid "Estimates of effect size"
+msgstr "Schattingen van effectgrootte"
+
+msgctxt "Nonparametrics|"
+msgid "ε²"
+msgstr "ε²"
+
+msgctxt "Nonparametrics|"
+msgid "η²"
+msgstr "η²"
+
+msgctxt "Nonparametrics|"
+msgid "Confidence"
+msgstr "Betrouwbaarheid"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Q-Q plot of residuals"
+msgstr "Q-Q grafiek van residuen"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Conditional comparisons for interactions"
+msgstr "Conditionele vergelijkingen voor interacties"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Normalize error bars"
+msgstr "Normaliseer foutbalken"
+
+msgctxt "DescriptivePlots|"
+msgid "Normalize error bars"
+msgstr "Normaliseer foutbalken"
+
+msgctxt "Display|"
+msgid "partial ω²"
+msgstr "partiële ω²"
+
+msgctxt "Display|"
+msgid "Confidence intervals"
+msgstr "Betrouwbaarheidsintervallen"
+
+msgctxt "Nonparametrics|"
+msgid "Dunn's post hoc tests"
+msgstr "Dunn's post hoc toetsen"
+
+msgctxt "PostHoc|"
+msgid "Conditional comparisons for interactions"
+msgstr "Conditionele vergelijkingen voor interacties"
+
+msgctxt "PostHocDisplay|"
+msgid "Flag significant comparisons"
+msgstr "Markeer significante vergelijkingen"
+
+msgctxt "PostHocDisplay|"
+msgid "Letter-based grouping table"
+msgstr "Groeperingstabel op basis van letters"
+
+msgctxt "PostHocDisplay|"
+msgid "α-level:"
+msgstr "α-niveau:"
+
+msgctxt "BarPlots|"
+msgid "Error bars"
+msgstr "Foutbalken"
+
+msgctxt "DescriptivePlots|"
+msgid "Error bars"
+msgstr "Foutbalken"
+
+msgctxt "Contrasts|"
+msgid "Effect size (cohen's d)"
+msgstr ""

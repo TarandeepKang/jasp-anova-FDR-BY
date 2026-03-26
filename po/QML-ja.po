@@ -1,0 +1,1369 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Language: ja\n"
+"X-Qt-Contexts: true\n"
+
+msgctxt "Description|"
+msgid "ANOVA"
+msgstr "分散分析"
+
+msgctxt "Description|"
+msgid "Classical"
+msgstr "伝統的"
+
+msgctxt "Description|"
+msgid "Repeated Measures ANOVA"
+msgstr "反復測定分散分析"
+
+msgctxt "Description|"
+msgid "ANCOVA"
+msgstr "共分散分析"
+
+msgctxt "Description|"
+msgid "MANOVA"
+msgstr "多変量分散分析"
+
+msgctxt "Description|"
+msgid "Bayesian"
+msgstr "ベイジアン"
+
+msgctxt "Description|"
+msgid "Bayesian ANOVA"
+msgstr "ベイジアン分散分析"
+
+msgctxt "Description|"
+msgid "Bayesian Repeated Measures ANOVA"
+msgstr "ベイジアン反復測定分散分析"
+
+msgctxt "Description|"
+msgid "Bayesian ANCOVA"
+msgstr "ベイジアン共分散分析"
+
+msgctxt "Ancova|"
+msgid "Dependent Variable"
+msgstr "従属変数"
+
+msgctxt "Ancova|"
+msgid "Fixed Factors"
+msgstr "固定要因"
+
+msgctxt "Ancova|"
+msgid "Random Factors"
+msgstr "変動要因"
+
+msgctxt "Ancova|"
+msgid "Covariates"
+msgstr "共変量"
+
+msgctxt "Ancova|"
+msgid "WLS Weights"
+msgstr "重みつけ最小二乗法ウェイト"
+
+msgctxt "Ancova|"
+msgid "Factor covariate independence check"
+msgstr "要因共変量の独立性チェック"
+
+msgctxt "AncovaBayesian|"
+msgid "Dependent Variable"
+msgstr "従属変数"
+
+msgctxt "AncovaBayesian|"
+msgid "Fixed Factors"
+msgstr "固定要因"
+
+msgctxt "AncovaBayesian|"
+msgid "Random Factors"
+msgstr "変動要因"
+
+msgctxt "AncovaBayesian|"
+msgid "Covariates"
+msgstr "共変量"
+
+msgctxt "Anova|"
+msgid "Dependent Variable"
+msgstr "従属変数"
+
+msgctxt "Anova|"
+msgid "Fixed Factors"
+msgstr "固定要因"
+
+msgctxt "Anova|"
+msgid "Random Factors"
+msgstr "変動要因"
+
+msgctxt "Anova|"
+msgid "WLS Weights"
+msgstr "重みつけ最小二乗法ウェイト"
+
+msgctxt "AnovaBayesian|"
+msgid "Dependent Variable"
+msgstr "従属変数"
+
+msgctxt "AnovaBayesian|"
+msgid "Fixed Factors"
+msgstr "固定要因"
+
+msgctxt "AnovaBayesian|"
+msgid "Random Factors"
+msgstr "変動要因"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Repeated Measures Factors"
+msgstr "反復測定要因"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Repeated Measures Cells"
+msgstr "反復測定のセル"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Between Subject Factors"
+msgstr "参加者間要因"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Covariates"
+msgstr "共変量"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Model"
+msgstr "モデル"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Repeated Measures Components"
+msgstr "反復測定コンポーネント"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Model Terms"
+msgstr "モデル項"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Between Subjects Components"
+msgstr "参加者間コンポーネント"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Model terms"
+msgstr "モデル項"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Assumption Checks"
+msgstr "仮定のチェック"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Sphericity tests"
+msgstr "球面性検定"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Sphericity corrections"
+msgstr "球面性の補正"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "None"
+msgstr "なし"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Greenhouse-Geisser"
+msgstr "グリーンハウス・ゲイザー(Greenhouse-Geisser)"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Huynh-Feldt"
+msgstr "フィン・フェルト(Huynh-Feldt)"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Homogeneity tests"
+msgstr "等質性検定"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Post Hoc Tests"
+msgstr "事後検定"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Effect size"
+msgstr "効果量"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Correction"
+msgstr "補正"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Holm"
+msgstr "ホルム(Holm)"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Bonferroni"
+msgstr "ボンフェローニ(Bonferroni)"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Tukey"
+msgstr "テューキー(Tukey)"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Factors"
+msgstr "要因"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Label y-axis"
+msgstr "Y軸のラベル"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Average across unused RM factors"
+msgstr "使用してない反復要因の平均"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Pool error terms"
+msgstr "プール誤差項"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Nonparametrics"
+msgstr "ノンパラメトリック"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "RM Factor"
+msgstr "反復測定要因"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Optional Grouping Factor"
+msgstr "追加的な群の要因"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Conover's post hoc tests"
+msgstr "コノバー(Conover)の事後検定"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "Repeated Measures Factors"
+msgstr "反復測定要因"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "Repeated Measures Cells"
+msgstr "反復測定のセル"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "Between Subject Factors"
+msgstr "参加者間要因"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "Covariates"
+msgstr "共変量"
+
+msgctxt "Manova|"
+msgid "Dependent Variables"
+msgstr "従属変数"
+
+msgctxt "Manova|"
+msgid "Fixed Factors"
+msgstr "固定要因"
+
+msgctxt "Manova|"
+msgid "Random Factors"
+msgstr "変動要因"
+
+msgctxt "Manova|"
+msgid "Model"
+msgstr "モデル"
+
+msgctxt "Manova|"
+msgid "Components"
+msgstr "コンポーネント"
+
+msgctxt "Manova|"
+msgid "Model Terms"
+msgstr "モデル項"
+
+msgctxt "Manova|"
+msgid "Include intercept"
+msgstr "切片を含む"
+
+msgctxt "Manova|"
+msgid "Additional Options"
+msgstr "追加オプション"
+
+msgctxt "Manova|"
+msgid "Test"
+msgstr "検定"
+
+msgctxt "Manova|"
+msgid "Pillai"
+msgstr "Pillai"
+
+msgctxt "Manova|"
+msgid "Wilks"
+msgstr "Wilks"
+
+msgctxt "Manova|"
+msgid "Hotelling-Lawley"
+msgstr "Hotelling-Lawley"
+
+msgctxt "Manova|"
+msgid "Roy"
+msgstr "Roy"
+
+msgctxt "Manova|"
+msgid "Assumption Checks"
+msgstr "仮定のチェック"
+
+msgctxt "Manova|"
+msgid "Homogeneity of covariance matrices"
+msgstr "共変量行列の等質性"
+
+msgctxt "Manova|"
+msgid "Multivariate normality"
+msgstr "多変量正規性"
+
+msgctxt "Manova|"
+msgid "Display"
+msgstr "表示"
+
+msgctxt "Manova|"
+msgid "ANOVA tables"
+msgstr "分散分析表"
+
+msgctxt "Manova|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Vovk-Sellke maximum p比"
+
+msgctxt "Description|"
+msgid "Evaluate the difference between multiple means"
+msgstr "複数の平均値差を評価する"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Scheffé"
+msgstr "シェフェ(Scheffe)"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "RM Factor"
+msgstr "反復測定要因"
+
+msgctxt "RainCloudPlots|"
+msgid "Raincloud Plots"
+msgstr "雨雲プロット"
+
+msgctxt "RainCloudPlots|"
+msgid "Factors"
+msgstr "要因"
+
+msgctxt "RainCloudPlots|"
+msgid "Horizontal Axis"
+msgstr "横軸"
+
+msgctxt "RainCloudPlots|"
+msgid "Separate Plots"
+msgstr "分割プロット"
+
+msgctxt "RainCloudPlots|"
+msgid "Horizontal display"
+msgstr "水平方向の表示"
+
+msgctxt "RainCloudPlots|"
+msgid "Label y-axis"
+msgstr "Y軸のラベル"
+
+msgctxt "OrderRestrictions|"
+msgid "Model 1"
+msgstr "モデル1"
+
+msgctxt "OrderRestrictions|"
+msgid "Click to learn more about the syntax for order restrictions."
+msgstr ""
+"順序制約におけるシンタックスの詳細については、ここをクリックしてください."
+
+msgctxt "OrderRestrictions|"
+msgid "Include intercept"
+msgstr "切片を含む"
+
+msgctxt "OrderRestrictions|"
+msgid "Model comparison"
+msgstr "モデル比較"
+
+msgctxt "OrderRestrictions|"
+msgid "None"
+msgstr "なし"
+
+msgctxt "OrderRestrictions|"
+msgid "HC0"
+msgstr "HC0"
+
+msgctxt "OrderRestrictions|"
+msgid "HC1"
+msgstr "HC1"
+
+msgctxt "OrderRestrictions|"
+msgid "HC2"
+msgstr "HC2"
+
+msgctxt "OrderRestrictions|"
+msgid "HC3"
+msgstr "HC3"
+
+msgctxt "OrderRestrictions|"
+msgid "HC4"
+msgstr "HC4"
+
+msgctxt "OrderRestrictions|"
+msgid "HC4m"
+msgstr "HC4m"
+
+msgctxt "OrderRestrictions|"
+msgid "HC5"
+msgstr "HC5"
+
+msgctxt "OrderRestrictions|"
+msgid "Restricted Marginal Means"
+msgstr "制約付き周辺平均"
+
+msgctxt "OrderRestrictions|"
+msgid ""
+"Ctrl + Enter to apply. Click on the blue button above for help on the "
+"restriction syntax"
+msgstr ""
+"Ctrl + Enter で適用されます。上の青いボタンをクリックすると、制限構文のヘルプ"
+"が表示されます"
+
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid ""
+"This analysis was created with an older version of JASP (or a dynamic "
+"module). Since then, the model specification of the Bayesian Repeated "
+"Measures ANOVA has changed. By default, all models now include random slopes "
+"for all but the highest order repeated-measures interaction to avoid "
+"discrepancies with the frequentist repeated measures ANOVA."
+msgstr ""
+
+#, fuzzy
+msgctxt "AdditionalOptions|"
+msgid "Additional Options"
+msgstr "追加オプション"
+
+msgctxt "AdditionalOptions|"
+msgid "Specify Prior on Coefficients"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "For fixed and random terms"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "For each term individually"
+msgstr ""
+
+#, fuzzy
+msgctxt "AdditionalOptions|"
+msgid "r scale fixed effects"
+msgstr "固定効果のr スケール"
+
+#, fuzzy
+msgctxt "AdditionalOptions|"
+msgid "r scale random effects"
+msgstr "ランダム効果のrスケール"
+
+#, fuzzy
+msgctxt "AdditionalOptions|"
+msgid "r scale covariates"
+msgstr "共変量のrスケール"
+
+#, fuzzy
+msgctxt "AdditionalOptions|"
+msgid "Numerical Accuracy"
+msgstr "数値精度"
+
+#, fuzzy
+msgctxt "AdditionalOptions|"
+msgid "Auto"
+msgstr "自動"
+
+#, fuzzy
+msgctxt "AdditionalOptions|"
+msgid "Manual"
+msgstr "手動"
+
+#, fuzzy
+msgctxt "AdditionalOptions|"
+msgid "No. samples"
+msgstr "サンプル数"
+
+#, fuzzy
+msgctxt "AdditionalOptions|"
+msgid "Posterior Samples"
+msgstr "事後分布サンプル"
+
+msgctxt "AdditionalOptions|"
+msgid "Legacy results"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid ""
+"When checked, the random slopes of repeated measures factors are omitted as "
+"in JASP <=0.16. Omitting the random slopes may yield completely different "
+"results from the frequentist ANOVA."
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Hide nuisance in model"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid ""
+"When checked, the nuisance parameters common to all models are omitted from "
+"the model specification."
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Enforce the Principle of Marginality"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "For fixed effects"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "For random slopes"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Model Prior"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Uniform"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Beta binomial"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "a"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "b"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Wilson"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "λ"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Castillo"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "u"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Bernoulli"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "p"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Custom"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Term"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Prior incl. prob."
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "r-scale"
+msgstr ""
+
+#, fuzzy
+msgctxt "BayesFactorOrder|"
+msgid "Order"
+msgstr "順序"
+
+#, fuzzy
+msgctxt "BayesFactorOrder|"
+msgid "Compare to best model"
+msgstr "ベストモデルとの比較"
+
+#, fuzzy
+msgctxt "BayesFactorOrder|"
+msgid "Compare to null model"
+msgstr "帰無モデルとの比較"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Tables"
+msgstr "表"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Effects"
+msgstr "効果"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Across all models"
+msgstr "全てのモデル"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Across matched models"
+msgstr "一致したモデル"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Estimates"
+msgstr "推定値"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Model averaged R²"
+msgstr "モデル平均R²"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Descriptives"
+msgstr "記述統計量"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Credible interval"
+msgstr "信用区間"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Order"
+msgstr "順序"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Compare to best model"
+msgstr "ベストモデルとの比較"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Compare to null model"
+msgstr "帰無モデルとの比較"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Plots"
+msgstr "プロット"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Model averaged posteriors"
+msgstr "モデル平均事後分布"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Group levels in single plot"
+msgstr "群の水準を１つにプロットする"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Individual plot per level"
+msgstr "水準ごとに個別のプロット"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Q-Q plot of residuals"
+msgstr "残差のQ-Qプロット"
+
+#, fuzzy
+msgctxt "DefaultOptions|"
+msgid "Posterior R²"
+msgstr "事後R²"
+
+#, fuzzy
+msgctxt "DescriptivesPlots|"
+msgid "Descriptives Plots"
+msgstr "記述統計量プロット"
+
+#, fuzzy
+msgctxt "DescriptivesPlots|"
+msgid "Factors"
+msgstr "要因"
+
+#, fuzzy
+msgctxt "DescriptivesPlots|"
+msgid "Horizontal Axis"
+msgstr "横軸"
+
+#, fuzzy
+msgctxt "DescriptivesPlots|"
+msgid "Separate Lines"
+msgstr "分割線"
+
+#, fuzzy
+msgctxt "DescriptivesPlots|"
+msgid "Separate Plots"
+msgstr "分割プロット"
+
+#, fuzzy
+msgctxt "DescriptivesPlots|"
+msgid "Display"
+msgstr "表示"
+
+#, fuzzy
+msgctxt "DescriptivesPlots|"
+msgid "Credible interval"
+msgstr "信用区間"
+
+#, fuzzy
+msgctxt "ModelTerms|"
+msgid "Model"
+msgstr "モデル"
+
+#, fuzzy
+msgctxt "ModelTerms|"
+msgid "Components"
+msgstr "コンポーネント"
+
+msgctxt "OrderRestrictions|"
+msgid "Order Restricted Hypotheses"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid ""
+"Enter each restriction of one hypothesis on a new line, e.g., \n"
+"factorLow == factorMid\n"
+"factorMid < factorHigh\n"
+"where 'factor' is the factor (or covariate) name and 'Low'/'Mid'/'High' are "
+"the factor level names.\n"
+"Click on the 'plus' icon to add more hypotheses. \n"
+"Click the information icon for more examples."
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Syntax settings"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Show available coefficients"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Set for all models"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Model summary"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Marginal means"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Informed hypothesis tests"
+msgstr ""
+
+#, qt-format
+msgctxt "OrderRestrictions|"
+msgid "Summary for %1"
+msgstr ""
+
+#, qt-format
+msgctxt "OrderRestrictions|"
+msgid "Marginal means for %1"
+msgstr ""
+
+#, qt-format
+msgctxt "OrderRestrictions|"
+msgid "Informed hypothesis tests for %1"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Complement model"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Unconstrained model"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Add to comparison"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Add weight ratios"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Reference model"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Relative weights matrix"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Compare model coefficients"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Highlight active restrictions"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Uncertainty quantification"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Heterogeneity correction"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Bootstrapping"
+msgstr ""
+
+msgctxt "OrderRestrictions|"
+msgid "Samples"
+msgstr ""
+
+#, fuzzy
+msgctxt "OrderRestrictions|"
+msgid "Confidence intervals"
+msgstr "信頼区間"
+
+msgctxt "OrderRestrictions|"
+msgid "Terms"
+msgstr ""
+
+#, fuzzy
+msgctxt "PostHocTests|"
+msgid "Post Hoc Tests"
+msgstr "事後検定"
+
+#, fuzzy
+msgctxt "PostHocTests|"
+msgid "Correction"
+msgstr "補正"
+
+#, fuzzy
+msgctxt "PostHocTests|"
+msgid "Null control"
+msgstr "帰無コントロール"
+
+#, fuzzy
+msgctxt "SingleModelInference|"
+msgid "Single Model Inference"
+msgstr "単一モデルの推論"
+
+#, fuzzy
+msgctxt "SingleModelInference|"
+msgid "Components"
+msgstr "コンポーネント"
+
+#, fuzzy
+msgctxt "SingleModelInference|"
+msgid "Specific Model Terms"
+msgstr "特定のモデル項"
+
+#, fuzzy
+msgctxt "SingleModelInference|"
+msgid "Tables"
+msgstr "表"
+
+#, fuzzy
+msgctxt "SingleModelInference|"
+msgid "Estimates"
+msgstr "推定値"
+
+#, fuzzy
+msgctxt "SingleModelInference|"
+msgid "R²"
+msgstr "R²"
+
+#, fuzzy
+msgctxt "SingleModelInference|"
+msgid "Plots"
+msgstr "プロット"
+
+#, fuzzy
+msgctxt "SingleModelInference|"
+msgid "Marginal posteriors"
+msgstr "周辺事後分布"
+
+#, fuzzy
+msgctxt "SingleModelInference|"
+msgid "Group levels in single plot"
+msgstr "群の水準を１つにプロットする"
+
+#, fuzzy
+msgctxt "SingleModelInference|"
+msgid "Individual plot per level"
+msgstr "水準ごとに個別のプロット"
+
+#, fuzzy
+msgctxt "SingleModelInference|"
+msgid "Q-Q plot of residuals"
+msgstr "残差のQ-Qプロット"
+
+#, fuzzy
+msgctxt "SingleModelInference|"
+msgid "Posterior R²"
+msgstr "事後R²"
+
+#, fuzzy
+msgctxt "AssumptionChecks|"
+msgid "Assumption Checks"
+msgstr "仮定のチェック"
+
+#, fuzzy
+msgctxt "AssumptionChecks|"
+msgid "Homogeneity tests"
+msgstr "等質性検定"
+
+#, fuzzy
+msgctxt "AssumptionChecks|"
+msgid "Homogeneity corrections"
+msgstr "等質性補正"
+
+#, fuzzy
+msgctxt "AssumptionChecks|"
+msgid "None"
+msgstr "なし"
+
+#, fuzzy
+msgctxt "AssumptionChecks|"
+msgid "Brown-Forsythe"
+msgstr "ブラウン・フォーサイス(Brown-Forsythe)"
+
+#, fuzzy
+msgctxt "AssumptionChecks|"
+msgid "Welch"
+msgstr "ウェルチ(Welch)"
+
+#, fuzzy
+msgctxt "AssumptionChecks|"
+msgid "Q-Q plot of residuals"
+msgstr "残差のQ-Qプロット"
+
+msgctxt "Contrasts|"
+msgid "Contrasts"
+msgstr ""
+
+#, fuzzy
+msgctxt "Contrasts|"
+msgid "Confidence intervals"
+msgstr "信頼区間"
+
+#, fuzzy
+msgctxt "DescriptivePlots|"
+msgid "Descriptives Plots"
+msgstr "記述統計量プロット"
+
+#, fuzzy
+msgctxt "DescriptivePlots|"
+msgid "Factors"
+msgstr "要因"
+
+#, fuzzy
+msgctxt "DescriptivePlots|"
+msgid "Horizontal Axis"
+msgstr "横軸"
+
+#, fuzzy
+msgctxt "DescriptivePlots|"
+msgid "Separate Lines"
+msgstr "分割線"
+
+#, fuzzy
+msgctxt "DescriptivePlots|"
+msgid "Separate Plots"
+msgstr "分割プロット"
+
+#, fuzzy
+msgctxt "DescriptivePlots|"
+msgid "Display"
+msgstr "表示"
+
+#, fuzzy
+msgctxt "DescriptivePlots|"
+msgid "Confidence interval"
+msgstr "信頼区間"
+
+#, fuzzy
+msgctxt "DescriptivePlots|"
+msgid "Standard error"
+msgstr "標準誤差"
+
+#, fuzzy
+msgctxt "Display|"
+msgid "Display"
+msgstr "表示"
+
+#, fuzzy
+msgctxt "Display|"
+msgid "Descriptive statistics"
+msgstr "記述統計"
+
+#, fuzzy
+msgctxt "Display|"
+msgid "Estimates of effect size"
+msgstr "効果量の推定値"
+
+#, fuzzy
+msgctxt "Display|"
+msgid "η²"
+msgstr "η²"
+
+#, fuzzy
+msgctxt "Display|"
+msgid "partial η²"
+msgstr "偏η²"
+
+#, fuzzy
+msgctxt "Display|"
+msgid "general η²"
+msgstr "一般化η²"
+
+#, fuzzy
+msgctxt "Display|"
+msgid "ω²"
+msgstr "ω²"
+
+#, fuzzy
+msgctxt "Display|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Vovk-Sellke maximum p比"
+
+#, fuzzy
+msgctxt "MarginalMeans|"
+msgid "Marginal Means"
+msgstr "周辺平均"
+
+#, fuzzy
+msgctxt "MarginalMeans|"
+msgid "From"
+msgstr "次から"
+
+#, fuzzy
+msgctxt "MarginalMeans|"
+msgid "bootstraps"
+msgstr "ブートス トラップ"
+
+#, fuzzy
+msgctxt "MarginalMeans|"
+msgid "Compare marginal means to 0"
+msgstr "周辺平均を 0 と比較する"
+
+#, fuzzy
+msgctxt "MarginalMeans|"
+msgid "Confidence interval adjustment"
+msgstr "信頼区間の調整"
+
+#, fuzzy
+msgctxt "MarginalMeans|"
+msgid "None"
+msgstr "なし"
+
+#, fuzzy
+msgctxt "Models|"
+msgid "Model"
+msgstr "モデル"
+
+#, fuzzy
+msgctxt "Models|"
+msgid "Components"
+msgstr "コンポーネント"
+
+#, fuzzy
+msgctxt "Models|"
+msgid "Model Terms"
+msgstr "モデル項"
+
+#, fuzzy
+msgctxt "Nonparametrics|"
+msgid "Nonparametrics"
+msgstr "ノンパラメトリック"
+
+#, fuzzy
+msgctxt "Nonparametrics|"
+msgid "Kruskal-Wallis Test"
+msgstr "クラスカル・ウォリス(Kruskal-Wallis)検定"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Post Hoc Tests"
+msgstr "事後検定"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Type"
+msgstr "タイプ"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Standard"
+msgstr "標準"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "From"
+msgstr "次から"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "bootstraps"
+msgstr "ブートス トラップ"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Effect size"
+msgstr "効果量"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Games-Howell"
+msgstr "ゲームス・ハウエル(Games-Howell)"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Dunnett"
+msgstr "ダネット(Dunnett)"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Correction"
+msgstr "補正"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Tukey"
+msgstr "テューキー(Tukey)"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Scheffé"
+msgstr "シェフェ(Scheffe)"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Bonferroni"
+msgstr "ボンフェローニ(Bonferroni)"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Holm"
+msgstr "ホルム(Holm)"
+
+#, fuzzy
+msgctxt "PostHoc|"
+msgid "Šidák"
+msgstr "シダック(Šidák)"
+
+#, fuzzy
+msgctxt "PostHocDisplay|"
+msgid "Display"
+msgstr "表示"
+
+#, fuzzy
+msgctxt "PostHocDisplay|"
+msgid "Confidence intervals"
+msgstr "信頼区間"
+
+#, fuzzy
+msgctxt "SimpleMainEffects|"
+msgid "Simple Main Effects"
+msgstr "単純主効果"
+
+#, fuzzy
+msgctxt "SimpleMainEffects|"
+msgid "Factors"
+msgstr "要因"
+
+#, fuzzy
+msgctxt "SimpleMainEffects|"
+msgid "Simple Effect Factor"
+msgstr "単純効果を検討する要因"
+
+#, fuzzy
+msgctxt "SimpleMainEffects|"
+msgid "Moderator Factor 1"
+msgstr "調整要因１"
+
+#, fuzzy
+msgctxt "SimpleMainEffects|"
+msgid "Moderator Factor 2"
+msgstr "調整要因２"
+
+#, fuzzy
+msgctxt "SumOfSquares|"
+msgid "Sum of squares"
+msgstr "平方和"
+
+#, qt-format
+msgctxt "SumOfSquares|"
+msgid "Type %1"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Coefficient Prior"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Integration Method"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Automatic"
+msgstr ""
+
+msgctxt "AdditionalOptions|"
+msgid "Laplace approximation"
+msgstr ""
+
+#, fuzzy
+msgctxt "AnovaRepeatedMeasuresBayesian|"
+msgid "Label y-axis"
+msgstr "Y軸のラベル"
+
+msgctxt "DefaultOptions|"
+msgid "Limit No. Models Shown"
+msgstr ""
+
+msgctxt "DefaultOptions|"
+msgid "No"
+msgstr ""
+
+msgctxt "DefaultOptions|"
+msgid "Yes, show best"
+msgstr ""
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Pool error term for follow-up tests"
+msgstr ""
+
+msgctxt "Contrasts|"
+msgid "Pool error term for follow-up tests"
+msgstr ""
+
+msgctxt "MarginalMeans|"
+msgid "Pool error term for follow-up tests"
+msgstr ""
+
+msgctxt "BarPlots|"
+msgid "Bar Plots"
+msgstr ""
+
+#, fuzzy
+msgctxt "BarPlots|"
+msgid "Factors"
+msgstr "要因"
+
+#, fuzzy
+msgctxt "BarPlots|"
+msgid "Horizontal Axis"
+msgstr "横軸"
+
+#, fuzzy
+msgctxt "BarPlots|"
+msgid "Separate Plots"
+msgstr "分割プロット"
+
+#, fuzzy
+msgctxt "BarPlots|"
+msgid "Display"
+msgstr "表示"
+
+#, fuzzy
+msgctxt "BarPlots|"
+msgid "Confidence interval"
+msgstr "信頼区間"
+
+#, fuzzy
+msgctxt "BarPlots|"
+msgid "Credible interval"
+msgstr "信用区間"
+
+#, fuzzy
+msgctxt "BarPlots|"
+msgid "Standard error"
+msgstr "標準誤差"
+
+msgctxt "BarPlots|"
+msgid "Fix horizontal axis to 0"
+msgstr ""
+
+#, fuzzy
+msgctxt "Nonparametrics|"
+msgid "Estimates of effect size"
+msgstr "効果量の推定値"
+
+msgctxt "Nonparametrics|"
+msgid "ε²"
+msgstr ""
+
+#, fuzzy
+msgctxt "Nonparametrics|"
+msgid "η²"
+msgstr "η²"
+
+msgctxt "Nonparametrics|"
+msgid "Confidence"
+msgstr ""
+
+#, fuzzy
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Q-Q plot of residuals"
+msgstr "残差のQ-Qプロット"
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Conditional comparisons for interactions"
+msgstr ""
+
+msgctxt "AnovaRepeatedMeasures|"
+msgid "Normalize error bars"
+msgstr ""
+
+msgctxt "DescriptivePlots|"
+msgid "Normalize error bars"
+msgstr ""
+
+msgctxt "Display|"
+msgid "partial ω²"
+msgstr ""
+
+#, fuzzy
+msgctxt "Display|"
+msgid "Confidence intervals"
+msgstr "信頼区間"
+
+msgctxt "Nonparametrics|"
+msgid "Dunn's post hoc tests"
+msgstr ""
+
+msgctxt "PostHoc|"
+msgid "Conditional comparisons for interactions"
+msgstr ""
+
+msgctxt "PostHocDisplay|"
+msgid "Flag significant comparisons"
+msgstr ""
+
+msgctxt "PostHocDisplay|"
+msgid "Letter-based grouping table"
+msgstr ""
+
+msgctxt "PostHocDisplay|"
+msgid "α-level:"
+msgstr ""
+
+msgctxt "BarPlots|"
+msgid "Error bars"
+msgstr ""
+
+msgctxt "DescriptivePlots|"
+msgid "Error bars"
+msgstr ""
+
+msgctxt "Contrasts|"
+msgid "Effect size (cohen's d)"
+msgstr ""
